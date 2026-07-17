@@ -2,14 +2,14 @@ spring:
   application:
     name: sample
   datasource:
-    url: jdbc:mysql://localhost:3306/bookstore_db
+    url: jdbc:mysql://localhost:3306/bookstoredb
     username: root
     password: root
     driver-class-name: com.mysql.cj.jdbc.Driver
-#  jpa:
-#    hibernate:
-#      ddl-auto: update
-    show-sql: true
+  jpa:
+    hibernate:
+      ddl-auto: update
+      show-sql: true
 
 server:
   port: 8085

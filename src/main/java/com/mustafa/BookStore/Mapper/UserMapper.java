@@ -12,7 +12,7 @@ public class UserMapper {
         return dto;
     }
 
-    public static User toEntity(UserRequestDTO dto){
+    public static User toEntity(UserRequestDTO dto) {
         User user = new User();
         user.setUsername(dto.getUsername());
         user.setPassword(dto.getPassword());
